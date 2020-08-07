@@ -109,7 +109,7 @@ div@roof_side {
 facade[front] {
     use: brown_brick;
     symmetry: middle-of-last;
-    symmetry-flip: flip;
+    symmetryFlip: true;
     markup: [
         div{
             use: window_and_balcony;
@@ -217,7 +217,7 @@ The style block
 facade[front] {
     use: brown_brick;
     symmetry: middle-of-last;
-    symmetry-flip: flip;
+    symmetryFlip: true;
     markup: [
         div{
             use: window_and_balcony;
