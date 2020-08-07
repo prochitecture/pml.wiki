@@ -195,7 +195,7 @@ Explicit referencing of other style blocks by name should allow sharing and reus
 
 It is also to allow better handling resources for rendering (e.g. reusing the same material or 3D geometry).
 
-Style blocks to be referenced by name must be defined in the very top of style hierarchy. The following syntaxis is proposed to define style blocks that can be referenced by name:
+Style blocks to be referenced by name must be defined at the very top of style hierarchy. The following syntaxis is proposed to define style blocks that can be referenced by name:
 ```css
 element_type@style_block_name {
 ...
