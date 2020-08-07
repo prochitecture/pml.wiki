@@ -8,7 +8,7 @@ footprint[condition] {
     roofShape: gabled;
 }
 ```
-Here and below a domain specific language PML (Prochitecture Markup Language) is used to describe the style of the building. The language is designed to be human-readable. A text file with the domain specific language can be used to share and exhange the building style. Other means are possible to describe the building style. For example XML, visual node-based editor (see below), etc. In each case the text, binary or visual representation of the building style must parsed and a Python structure similar to [the one](https://github.com/vvoovv/blender-osm/blob/release/style/default.py) used in the code must be created.
+Here and below a domain specific language PML (Prochitecture Markup Language) is used to describe the style of the building. The language is designed to be human-readable. A text file with the domain specific language can be used to share and exchange the building style. Other means are possible to describe the building style. For example XML, visual node-based editor (see below), etc. In each case the text, binary or visual representation of the building style must parsed and a Python structure similar to [the one](https://github.com/vvoovv/blender-osm/blob/release/style/default.py) used in the code must be created.
 
 A building volume is generated for the **Footprint** definition. The building volume contains a number of **Facade**s, **RoofSide**s, **Ridge**s. A style can be defined for them. For example, the front **Facade** is divided into repeating sections or divisions (**Div**s):
 
