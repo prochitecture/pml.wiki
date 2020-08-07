@@ -264,7 +264,7 @@ attribute: value;
 ```
 It resembles CSS. Each pair attribute-value must end with a semicolon.
 
-Finally, a markup can be defined within the square brackets **[ ] ** preceded by the attribute _markup_.
+Finally, a markup can be defined within the square brackets **[ ]** preceded by the attribute _markup_.
 
 Markup in the elements **Facade**, **Div**, **Level** define how the related element looks like.
 
