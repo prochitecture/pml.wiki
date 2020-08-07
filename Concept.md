@@ -1,5 +1,5 @@
 ## Basic idea ##
-![image](https://raw.githubusercontent.com/wiki/vvoovv/blender-osm/images/bldg2/zaandam_division.jpg)
+![image](https://raw.githubusercontent.com/wiki/prochitecture/pml/images/zaandam_division.jpg)
 
 Everything starts from a building **Footprint**. A number of levels, roof shape and other attributes can be defined for the **Footprint**:
 ```css
