@@ -242,7 +242,7 @@ A style block can have a condition in the header of the style block. The conditi
 ```css
 footprint[condition] {
     levels: 5;
-    roof-shape: gabled;
+    roofShape: gabled;
 }
 ```
 The style block is taken into account only if the _condition_ is evaluated to _true_.
